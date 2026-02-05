@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction à l'Automatisation RH | M2 MDRH</title>
+    <link rel="stylesheet" href="styles_automatisation.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <h1>🤖 Introduction à l'Automatisation RH</h1>
+            <div class="header-meta">
+                <div class="header-meta-item">
+                    <span>📚</span>
+                    <span>M2 Manager du Développement des Ressources Humaines</span>
+                </div>
+                <div class="header-meta-item">
+                    <span>🎯</span>
+                    <span>Bloc 3 : SIRH et exploitation de la Data - IA</span>
+                </div>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <div class="navbar-container">
+                <div class="nav-chapter active" onclick="scrollToChapter('objectives')">🎯 Objectifs</div>
+                <div class="nav-chapter" onclick="scrollToChapter('chapter1')">Chapitre 1</div>
+                <div class="nav-chapter" onclick="scrollToChapter('quiz1')">📝 Quiz 1</div>
+                <div class="nav-chapter" onclick="scrollToChapter('chapter2')">Chapitre 2</div>
+                <div class="nav-chapter" onclick="scrollToChapter('chapter3')">Chapitre 3</div>
+                <div class="nav-chapter" onclick="scrollToChapter('quiz2')">📝 Quiz 2</div>
+                <div class="nav-chapter" onclick="scrollToChapter('glossary')">📖 Glossaire</div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section id="objectives" class="objectives">
+            <h2>🎯 Objectifs pédagogiques</h2>
+            <p style="margin-bottom: 1.5rem;">À l'issue de ce cours, vous serez capable de :</p>
+            <ul>
+                <li><strong>Analyser</strong> les processus RH automatisables et évaluer leur retour sur investissement (ROI)</li>
+                <li><strong>Identifier</strong> les outils d'automatisation adaptés aux besoins de votre entreprise</li>
+                <li><strong>Piloter</strong> un projet d'automatisation en tenant compte des enjeux humains et organisationnels</li>
+                <li><strong>Comprendre</strong> les différents niveaux d'automatisation et leur application dans les RH</li>
+            </ul>
+        </section>
+
+        <!-- CHAPITRE 1 -->
+        <article id="chapter1" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapitre 1</div>
+                <h2 class="chapter-title">Fondamentaux de l'Automatisation RH</h2>
+            </div>
+
+            <section class="section">
+                <h3 class="section-title">1.1 Définitions et concepts clés</h3>
+
+                <div class="alert alert-info">
+                    <div class="alert-title">💡 Qu'est-ce que l'automatisation ?</div>
+                    L'automatisation consiste à <strong>déléguer à des systèmes informatiques des tâches répétitives et prévisibles</strong>.
+                    Objectif : Libérer du temps pour se concentrer sur les missions à forte valeur ajoutée.
+                </div>
+
+                <h4 class="subsection-title">Les 3 niveaux d'automatisation</h4>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-title">Niveau 1 : Simple</div>
+                        <p><strong>Principe :</strong> Si X → Alors Y</p>
+                        <p><strong>Exemple :</strong> Nouveau salarié → Email de bienvenue</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">Niveau 2 : Intelligente</div>
+                        <p><strong>Principe :</strong> Analyser contexte → Appliquer règles</p>
+                        <p><strong>Exemple :</strong> Demande congés → Vérifier solde → Valider/Refuser</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">Niveau 3 : Cognitive (IA)</div>
+                        <p><strong>Principe :</strong> Apprentissage automatique</p>
+                        <p><strong>Exemple :</strong> Tri CV qui s'améliore avec le temps</p>
+                    </div>
+                </div>
+
+                <h4 class="subsection-title">Vocabulaire essentiel</h4>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-title">Workflow</div>
+                        Ensemble d'étapes automatisées en séquence
+                    </div>
+                    <div class="card">
+                        <div class="card-title">API</div>
+                        Interface permettant à 2 logiciels de communiquer
+                    </div>
+                    <div class="card">
+                        <div class="card-title">Trigger</div>
+                        Événement qui lance un workflow
+                    </div>
+                    <div class="card">
+                        <div class="card-title">No-Code</div>
+                        Créer des automatisations sans coder
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3 class="section-title">1.2 Pourquoi automatiser maintenant ?</h3>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-title">⏱️ Gain de temps : 30-50%</div>
+                        Sur tâches administratives. Temps réaffecté vers missions stratégiques.
+                    </div>
+                    <div class="card">
+                        <div class="card-title">✅ Réduction erreurs</div>
+                        Conformité paie, RGPD. Contrôles automatiques.
+                    </div>
+                    <div class="card">
+                        <div class="card-title">😊 Expérience collaborateur</div>
+                        Rapidité, transparence, accessibilité 24/7.
+                    </div>
+                    <div class="card">
+                        <div class="card-title">📈 Scalabilité</div>
+                        Gérer plus de volume sans recruter.
+                    </div>
+                </div>
+            </section>
+        </article>
+
+        <!-- QUIZ 1 -->
+        <article id="quiz1" class="chapter" style="background: linear-gradient(135deg, #fff7ed 0%, #fed7aa 100%); border-left: 5px solid var(--accent-color);">
+            <div class="chapter-header">
+                <h2 class="chapter-title">📝 Quiz 1 : Maîtrisez-vous les fondamentaux ?</h2>
+                <p>5 questions pour valider votre compréhension du Chapitre 1</p>
+            </div>
+            <div id="quiz1-container"></div>
+        </article>
+
+        <!-- CHAPITRE 2 -->
+        <article id="chapter2" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapitre 2</div>
+                <h2 class="chapter-title">Identifier et Prioriser les Automatisations</h2>
+            </div>
+
+            <section class="section">
+                <h3 class="section-title">2.1 Le framework d'évaluation en 5 critères</h3>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-title">📅 Fréquence</div>
+                        <strong>Question :</strong> À quelle fréquence ?
+                        <ul style="margin-top: 0.5rem; padding-left: 1rem;">
+                            <li>🟢 Quotidien/Hebdo → Haute</li>
+                            <li>🟡 Mensuel → Moyenne</li>
+                            <li>🔴 Annuel → Basse</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">📊 Volume</div>
+                        <strong>Question :</strong> Combien de fois ?
+                        <ul style="margin-top: 0.5rem; padding-left: 1rem;">
+                            <li>🟢 > 50 fois/mois → Haute</li>
+                            <li>🟡 10-50 fois/mois → Moyenne</li>
+                            <li>🔴 < 10 fois/mois → Basse</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">🧩 Complexité</div>
+                        <strong>Question :</strong> Nombre d'étapes ?
+                        <ul style="margin-top: 0.5rem; padding-left: 1rem;">
+                            <li>🟢 < 5 étapes → Facile</li>
+                            <li>🟡 5-10 étapes → Faisable</li>
+                            <li>🔴 > 10 étapes → Difficile</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">📏 Standardisation</div>
+                        <strong>Question :</strong> Règles fixes ?
+                        <ul style="margin-top: 0.5rem; padding-left: 1rem;">
+                            <li>🟢 Oui → Excellente cible</li>
+                            <li>🟡 Partiellement → OK</li>
+                            <li>🔴 Non → Complexe</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">💎 Valeur ajoutée</div>
+                        <strong>Question :</strong> Jugement humain ?
+                        <ul style="margin-top: 0.5rem; padding-left: 1rem;">
+                            <li>🟢 Admin pur → À automatiser</li>
+                            <li>🟡 Mix → Partie auto</li>
+                            <li>🔴 Relationnel → Humain</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h4 class="subsection-title">La matrice Impact/Effort</h4>
+
+                <div class="alert alert-success">
+                    <div class="alert-title">🎯 QUICK WINS = Priorité #1</div>
+                    <strong>Faible effort + Fort impact</strong><br>
+                    Exemple : Automatiser l'envoi des bulletins de paie<br><br>
+                    <strong>Commencez par ici !</strong> Résultats rapides, confiance de l'équipe.
+                </div>
+            </section>
+
+            <section class="section">
+                <h3 class="section-title">2.2 Les 6 signaux d'alerte</h3>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-title">🔁 Tâche répétitive</div>
+                        L'équipe se plaint de "toujours faire la même chose"
+                    </div>
+                    <div class="card">
+                        <div class="card-title">📝 Ressaisie données</div>
+                        Mêmes infos saisies dans plusieurs outils
+                    </div>
+                    <div class="card">
+                        <div class="card-title">⏱️ Délais longs</div>
+                        Collaborateurs qui attendent longtemps
+                    </div>
+                    <div class="card">
+                        <div class="card-title">❌ Risque d'erreur élevé</div>
+                        Erreurs répétées coûteuses
+                    </div>
+                    <div class="card">
+                        <div class="card-title">😤 Frustration</div>
+                        Agacement exprimé sur les processus
+                    </div>
+                    <div class="card">
+                        <div class="card-title">📧 Avalanche emails</div>
+                        RH qui passent leur temps à relancer
+                    </div>
+                </div>
+
+                <div class="alert alert-danger">
+                    <div class="alert-title">🚨 Combo mortel</div>
+                    Si vous cochez <strong>4 signaux sur 6</strong>, c'est une urgence ! Priorisez immédiatement.
+                </div>
+            </section>
+
+            <section class="section">
+                <h3 class="section-title">2.3 Cas d'usage concrets</h3>
+
+                <h4 class="subsection-title">Cas #1 : Gestion des congés</h4>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-title">❌ AVANT (Manuel)</div>
+                        1. Email au manager<br>
+                        2. Manager cherche planning<br>
+                        3. Demande solde au RH<br>
+                        4. RH vérifie SIRH (3-24h)<br>
+                        5. Manager valide<br>
+                        6. RH saisit dans SIRH<br>
+                        7. RH confirme collaborateur<br><br>
+                        <strong style="color: var(--danger);">⏱️ 3-5 jours</strong>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">✅ APRÈS (Automatisé)</div>
+                        1. Formulaire en ligne<br>
+                        2. Vérification solde auto<br>
+                        3. Notification manager<br>
+                        4. Validation 1 clic<br>
+                        5. Mise à jour SIRH auto<br>
+                        6. Notification auto collaborateur<br><br>
+                        <strong style="color: var(--secondary);">⏱️ 2-4 heures</strong>
+                    </div>
+                </div>
+
+                <div class="alert alert-success">
+                    <div class="alert-title">💰 Calcul du ROI</div>
+                    <strong>200 demandes/mois :</strong><br>
+                    • Avant : 50h RH + 33h Manager = 83h/mois<br>
+                    • Après : 6,5h RH + 3,5h Manager = 10h/mois<br>
+                    • <strong>Économie : 73h/mois (900h/an)</strong>
+                </div>
+
+                <h4 class="subsection-title">Cas #2 : Tri de CV</h4>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-title">❌ Manuel</div>
+                        • 150-300 CV par poste<br>
+                        • Lecture 2-3 min/CV<br>
+                        • Ressaisie dans ATS<br>
+                        • Emails refus manuels<br><br>
+                        <strong>⏱️ 8-15h par recrutement</strong>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">✅ Automatisé</div>
+                        • Parsing automatique CV<br>
+                        • Scoring selon critères<br>
+                        • Tri auto par score<br>
+                        • Emails refus auto<br><br>
+                        <strong>⏱️ 2-3h (70-80% gain)</strong>
+                    </div>
+                </div>
+
+                <h4 class="subsection-title">Cas #3 : Attestations</h4>
+
+                <p><strong>Avant :</strong> Email RH → Chercher template → Remplir → PDF → Envoyer (10-15 min)</p>
+                <p><strong>Après :</strong> Portail RH → Choix type → Génération auto → Téléchargement (2 min, 100% autonome)</p>
+            </section>
+        </article>
+        <!-- CHAPITRE 3 -->
+        <article id="chapter3" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapitre 3</div>
+                <h2 class="chapter-title">Piloter un Projet d'Automatisation RH</h2>
+            </div>
+
+            <section class="section">
+                <h3 class="section-title">3.1 Les 4 phases d'un projet</h3>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-number">1</div>
+                        <div>
+                            <h4 style="margin-bottom: 0.5rem;">CADRAGE (Semaine 1-2)</h4>
+                            <p><strong>Objectif :</strong> Poser les bases</p>
+                            <ul style="margin-top: 0.5rem; padding-left: 1.25rem;">
+                                <li>Définir le périmètre</li>
+                                <li>Constituer l'équipe (RH, IT, métier)</li>
+                                <li>Fixer objectifs SMART</li>
+                                <li>Définir les KPIs</li>
+                                <li>Valider budget</li>
+                            </ul>
+                            <p style="margin-top: 0.5rem;"><strong>Livrable :</strong> Note de cadrage validée</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">2</div>
+                        <div>
+                            <h4 style="margin-bottom: 0.5rem;">CONCEPTION (Semaine 3-5)</h4>
+                            <p><strong>Objectif :</strong> Designer le workflow</p>
+                            <ul style="margin-top: 0.5rem; padding-left: 1.25rem;">
+                                <li>Cartographier processus actuel</li>
+                                <li>Modéliser processus cible</li>
+                                <li>Sélectionner l'outil</li>
+                                <li>Identifier connecteurs</li>
+                                <li>Anticiper exceptions</li>
+                            </ul>
+                            <p style="margin-top: 0.5rem;"><strong>Livrable :</strong> Schéma workflow + Spécifications</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">3</div>
+                        <div>
+                            <h4 style="margin-bottom: 0.5rem;">DÉPLOIEMENT (Semaine 6-10)</h4>
+                            <p><strong>Objectif :</strong> Lancer en production</p>
+                            <ul style="margin-top: 0.5rem; padding-left: 1.25rem;">
+                                <li>Développer/Configurer</li>
+                                <li>Tester en recette</li>
+                                <li>Former les utilisateurs</li>
+                                <li>Créer la documentation</li>
+                                <li>Communiquer largement</li>
+                            </ul>
+                            <p style="margin-top: 0.5rem;"><strong>Livrable :</strong> Workflow en prod + Documentation</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">4</div>
+                        <div>
+                            <h4 style="margin-bottom: 0.5rem;">OPTIMISATION (Continu)</h4>
+                            <p><strong>Objectif :</strong> Améliorer en continu</p>
+                            <ul style="margin-top: 0.5rem; padding-left: 1.25rem;">
+                                <li>Monitorer les KPIs</li>
+                                <li>Collecter les retours</li>
+                                <li>Identifier bugs/blocages</li>
+                                <li>Ajuster les règles</li>
+                                <li>Capitaliser</li>
+                            </ul>
+                            <p style="margin-top: 0.5rem;"><strong>Livrable :</strong> Reporting mensuel + Plan amélioration</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="alert alert-info">
+                    <div class="alert-title">💡 Règle d'or</div>
+                    Ne sautez JAMAIS la phase de cadrage ! 80% des échecs viennent d'un cadrage bâclé.
+                </div>
+            </section>
+
+            <section class="section">
+                <h3 class="section-title">3.2 Conduite du changement</h3>
+
+                <h4 class="subsection-title">Les 3 résistances (et comment y répondre)</h4>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-title">😰 "Ça va supprimer mon poste"</div>
+                        <strong>Votre réponse :</strong>
+                        <ul style="margin-top: 0.5rem; padding-left: 1rem;">
+                            <li>Rassurer sur l'objectif</li>
+                            <li>Repositionner vers stratégique</li>
+                            <li>Partager études positives</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">🤔 "Je ne sais pas utiliser"</div>
+                        <strong>Votre réponse :</strong>
+                        <ul style="margin-top: 0.5rem; padding-left: 1rem;">
+                            <li>Former</li>
+                            <li>Accompagner (parrainage)</li>
+                            <li>Simplifier (no-code)</li>
+                            <li>Soutenir (hotline)</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">😤 "On perd le contrôle"</div>
+                        <strong>Votre réponse :</strong>
+                        <ul style="margin-top: 0.5rem; padding-left: 1rem;">
+                            <li>Co-construire</li>
+                            <li>Expliquer (admin ≠ relationnel)</li>
+                            <li>Garder points validation</li>
+                            <li>Transparence règles</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h4 class="subsection-title">Les 5 facteurs de succès</h4>
+
+                <div class="alert alert-success">
+                    <div class="alert-title">✅ Facteur #1 : Démontrer les bénéfices</div>
+                    Commencer par un quick win. Mesurer et communiquer les gains. Témoignages des early adopters.
+                </div>
+
+                <div class="alert alert-success">
+                    <div class="alert-title">✅ Facteur #2 : Impliquer dès la conception</div>
+                    Ateliers de co-design. Test en mode pilote. Intégrer les feedbacks.
+                </div>
+
+                <div class="alert alert-success">
+                    <div class="alert-title">✅ Facteur #3 : Célébrer les quick wins</div>
+                    Communiquer chaque succès. Valoriser les contributeurs. Créer une dynamique.
+                </div>
+
+                <div class="alert alert-success">
+                    <div class="alert-title">✅ Facteur #4 : Communiquer massivement</div>
+                    Avant, pendant, après le lancement. Tous canaux : email, intranet, réunions, vidéos.
+                </div>
+
+                <div class="alert alert-success">
+                    <div class="alert-title">✅ Facteur #5 : Gouvernance claire</div>
+                    Définir les rôles. Documenter (charte). Comité de pilotage mensuel.
+                </div>
+            </section>
+
+            <section class="section">
+                <h3 class="section-title">3.3 Les 7 erreurs fatales</h3>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-title">❌ Automatiser mauvais processus</div>
+                        <strong>Solution :</strong> Optimiser D'ABORD, automatiser ENSUITE
+                    </div>
+                    <div class="card">
+                        <div class="card-title">❌ Vendor lock-in</div>
+                        <strong>Solution :</strong> Standards ouverts, réversibilité
+                    </div>
+                    <div class="card">
+                        <div class="card-title">❌ Non-conformité RGPD</div>
+                        <strong>Solution :</strong> Audit RGPD systématique
+                    </div>
+                    <div class="card">
+                        <div class="card-title">❌ Pas de compétences internes</div>
+                        <strong>Solution :</strong> Formation, transfert compétences
+                    </div>
+                    <div class="card">
+                        <div class="card-title">❌ Absence plan B</div>
+                        <strong>Solution :</strong> Plan rollback documenté
+                    </div>
+                    <div class="card">
+                        <div class="card-title">❌ Trop en parallèle</div>
+                        <strong>Solution :</strong> MVP, 1 processus à la fois
+                    </div>
+                    <div class="card">
+                        <div class="card-title">❌ Négliger exceptions</div>
+                        <strong>Solution :</strong> Lister TOUS les cas d'usage
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3 class="section-title">3.4 Les 6 KPIs essentiels</h3>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-title">Taux de Réussite</div>
+                        % workflows terminés sans erreur
+                    </div>
+                    <div class="card">
+                        <div class="card-title">Temps Gagné</div>
+                        Économie temps RH/mois
+                    </div>
+                    <div class="card">
+                        <div class="card-title">Délai Moyen</div>
+                        Temps traitement d'une demande
+                    </div>
+                    <div class="card">
+                        <div class="card-title">Volume Traité</div>
+                        Demandes automatisées/mois
+                    </div>
+                    <div class="card">
+                        <div class="card-title">Satisfaction</div>
+                        Note utilisateurs (enquête)
+                    </div>
+                    <div class="card">
+                        <div class="card-title">ROI</div>
+                        (Gains - Coûts) / Coûts × 100
+                    </div>
+                </div>
+
+                <div class="alert alert-success">
+                    <div class="alert-title">💡 Calcul ROI</div>
+                    <strong>Formule :</strong> ROI = (Gains - Coûts) / Coûts × 100<br><br>
+                    <strong>Exemple :</strong><br>
+                    • Coûts : 9 000€ (outil + temps projet + formation)<br>
+                    • Gains an 1 : 47 000€ (temps gagné + réduction erreurs)<br>
+                    • <strong>ROI = 422%</strong> → Chaque euro rapporte 4,22€ !
+                </div>
+            </section>
+        </article>
+
+        <!-- QUIZ 2 -->
+        <article id="quiz2" class="chapter" style="background: linear-gradient(135deg, #fff7ed 0%, #fed7aa 100%); border-left: 5px solid var(--accent-color);">
+            <div class="chapter-header">
+                <h2 class="chapter-title">📝 Quiz 2 : Prêt à piloter un projet ?</h2>
+                <p>5 questions sur les Chapitres 2 et 3</p>
+            </div>
+            <div id="quiz2-container"></div>
+        </article>
+
+        <!-- GLOSSAIRE -->
+        <article id="glossary" class="chapter">
+            <div class="chapter-header">
+                <h2 class="chapter-title">📖 Glossaire SIRH & Automatisation</h2>
+                <p>Les termes essentiels à maîtriser</p>
+            </div>
+
+            <div class="card-grid">
+                <div class="card">
+                    <div class="card-title">API</div>
+                    <p><strong>Application Programming Interface</strong></p>
+                    <p>Interface standardisée permettant à deux applications de communiquer. Grâce aux API, votre SIRH peut échanger avec votre paie, GTA, etc.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">ATS</div>
+                    <p><strong>Applicant Tracking System</strong></p>
+                    <p>Logiciel de gestion du recrutement qui centralise candidatures, automatise tri CV, facilite collaboration recruteurs.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Chatbot RH</div>
+                    <p>Assistant virtuel conversationnel répondant automatiquement aux questions fréquentes (solde congés, FAQ paie...).</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Connecteur</div>
+                    <p>Module pré-construit facilitant la connexion entre deux applications sans coder l'API. Ex: connecteur Gmail, Google Sheets.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">GTA</div>
+                    <p><strong>Gestion des Temps et Activités</strong></p>
+                    <p>Logiciel de suivi temps de travail : pointages, heures sup, absences, congés. Souvent interfacé avec la paie.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">LMS</div>
+                    <p><strong>Learning Management System</strong></p>
+                    <p>Plateforme de gestion de la formation : catalogue, inscriptions, parcours, certificats. Intégrable au SIRH.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">No-Code / Low-Code</div>
+                    <p>Approche créant automatisations sans code (no-code) ou avec peu de code (low-code), via interfaces visuelles glisser-déposer.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Parsing</div>
+                    <p>Analyse automatique d'un document (CV, contrat) pour extraire infos structurées (nom, diplômes, expériences).</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">RGPD</div>
+                    <p><strong>Règlement Général Protection Données</strong></p>
+                    <p>Réglementation UE encadrant traitement données personnelles. Obligations strictes en collecte, traitement, hébergement RH.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">ROI</div>
+                    <p><strong>Return On Investment</strong></p>
+                    <p>Indicateur mesurant rentabilité. Formule : (Gains - Coûts) / Coûts × 100. Justifie économiquement un projet.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">RPA</div>
+                    <p><strong>Robotic Process Automation</strong></p>
+                    <p>Technologie automatisant tâches répétitives en "imitant" actions humaines (clics, saisie). Pour apps legacy sans API.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">SaaS</div>
+                    <p><strong>Software as a Service</strong></p>
+                    <p>Logiciel hébergé cloud, accessible internet par abonnement. Avantages : pas d'install, MàJ auto, accessible partout.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">SIRH</div>
+                    <p><strong>Système Information RH</strong></p>
+                    <p>Ensemble outils logiciels gérant tous processus RH : paie, GTA, formation, recrutement, évaluation.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Trigger</div>
+                    <p><strong>Déclencheur</strong></p>
+                    <p>Événement lançant automatiquement un workflow. Ex: "nouvelle ligne tableur", "email reçu", "date atteinte".</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Webhook</div>
+                    <p>Mécanisme permettant à une app d'envoyer automatiquement données vers autre app lors d'un événement. API "inversée" temps réel.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Workflow</div>
+                    <p>Ensemble d'étapes automatisées s'exécutant en séquence pour accomplir un processus. Peut inclure conditions, boucles, branchements.</p>
+                </div>
+            </div>
+        </article>
+       
+
+    </div>
+
+    <footer class="footer">
+        <p><strong>M2 Manager du Développement des Ressources Humaines</strong></p>
+        <p style="margin-top: 0.5rem; opacity: 0.8;">
+            Module : SIRH et exploitation de la Data - IA | Bloc 3
+        </p>
+        <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.7;">
+            © 2025 - Support de cours destiné exclusivement à un usage pédagogique
+        </p>
+    </footer>
+
+    <script src="script_automatisation.js"></script>
+</body>
+</html>
